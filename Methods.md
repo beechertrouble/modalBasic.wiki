@@ -8,10 +8,10 @@ The following methods are available to you after init.
 		
 		```javascript
 			var args = {
-					header: 'header content with <span>markup</span>',
-					body: 'body content with <span>markup</span>, if you're into that kinda thing ...',
-					footer: 'footer content without markup, but this can take markup too.',
-					addClass : 'the_class_you_want_to_add_to_the_wrap or_classes',
+					header: "header content with <span>markup</span>",
+					body: "body content with <span>markup</span>, if you're into that kinda thing ...",
+					footer: "footer content without markup, but this can take markup too.",
+					addClass : "the_class_you_want_to_add_to_the_wrap or_classes",
 					showFor : 5000 // number of milliseconds to show the modal for, before hiding it automatically
 				};
 		```
