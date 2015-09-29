@@ -15,14 +15,14 @@ var hello = {
  ```
 - you can call this method directly like :
  ```javascript
-var hello = {
+ var hello = {
 		"en" : "hello",
 		"es" : "hola",
 		"fr" : "bonjour"
 		// ... etc
 	};
-// auto lang choice ...
-var helloTranslated = _mb.translate(hello);
-// or override for aspecific lang ...
-var helloFrance = _mb.translate(hello, 'fr');
+ // auto lang choice ...
+ var helloTranslated = _mb.translate(hello);
+ // or override for aspecific lang ...
+ var helloFrance = _mb.translate(hello, 'fr');
  ```
