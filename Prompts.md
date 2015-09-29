@@ -24,9 +24,8 @@
 	confirm: confrimArgs
 });
  ```
- 
 - Specify functionality within the callbacks 'yarp' and 'narp' :
-```javascript
+ ```javascript
 var confirmAction = function(_mb) {
 	// whatver you want, really ...
 },
@@ -41,4 +40,4 @@ _mb.show({
 			narp : cancelAction
 		}
 	});
-```
+ ```
