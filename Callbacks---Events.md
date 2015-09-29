@@ -1,5 +1,6 @@
 #### Callbacks / Events / Init
 - There's a pile of callbacks that can be defined when you init the _mb.
+- All callbacks are optional.
 - Most callbacks are passed : 
    - a reference to the modal object, and some local vars for the main bits of markup.
    - i.e. `_mb, $wrap, $header, $body, $footer, $close`
