@@ -1,2 +1,2 @@
 #modalBasic
-Trying to keep this one real bare bones and semantic - other things can extend it perhaps ...
+Trying to keep this one real bare bones, semantic, and accessible.
