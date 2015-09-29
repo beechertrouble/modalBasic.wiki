@@ -13,7 +13,8 @@ var hello = {
 		// ... etc
 	};
  ```
-- you can call this method directly like :
+- you can call this method directly like : 
+
  ```javascript
  var hello = {
 		"en" : "hello",
