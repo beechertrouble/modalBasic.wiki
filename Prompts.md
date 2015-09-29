@@ -1,5 +1,5 @@
 ### Confirm / Prompt
-- Based on the window.confirm method, but with greater styling and functional possibilities.
+- Based on the `window.confirm` method, but with greater styling and functional possibilities.
 
 - We're using a `"yarp/narp"` convention instead of `"confirm/cancel"`.
 
